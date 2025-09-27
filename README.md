@@ -22,4 +22,4 @@ Analyzed how unemployment rates changed across Indian states/regions using the `
 
 ---
 
-© Md Haris Asad – 2025
+Tejananda11
